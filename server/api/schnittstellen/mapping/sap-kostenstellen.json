@@ -1,0 +1,14 @@
+{
+  "quelle": "sap-kostenstellen",
+  "hinweis": "VORSCHLAG – mit Controlling abstimmen. Plan/Ist je Kostenstelle und Periode (z. B. S_ALR_87013611 oder KSB1 summiert). Die SAP-Kostenstellennummer wird über kostenstellen_zuordnung einer Kostenstelle des Dashboards zugeordnet – die Liste füllt das Controlling.",
+  "felder": {
+    "kostenstelle": { "spalte": ["Kostenstelle", "KoSt"], "pflicht": true },
+    "bezeichnung":  { "spalte": ["Bezeichnung", "Kostenstellenbezeichnung", "Name"] },
+    "periode":      { "spalte": ["Periode", "Monat"] },
+    "plan":         { "spalte": ["Plan", "Plankosten", "Plan gesamt"] },
+    "ist":          { "spalte": ["Ist", "Istkosten", "Ist gesamt"] }
+  },
+  "einstellungen": {
+    "kostenstellen_zuordnung": {}
+  }
+}

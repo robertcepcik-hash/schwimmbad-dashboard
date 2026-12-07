@@ -1,0 +1,58 @@
+{
+  "quelle": "projekte",
+  "hinweis": "VORSCHLAG – Projekte (Kurzname ist der Schlüssel). Fortschritt in % oder als Anteil 0–1. Spaltennamen mit IT/Buchhaltung abstimmen.",
+  "felder": {
+    "kurz": {
+      "spalte": [
+        "Kurzname",
+        "Projekt",
+        "Kürzel"
+      ],
+      "pflicht": true
+    },
+    "name": {
+      "spalte": [
+        "Bezeichnung",
+        "Name",
+        "Projektname"
+      ],
+      "pflicht": true
+    },
+    "budget": {
+      "spalte": [
+        "Budget",
+        "Budget EUR"
+      ],
+      "pflicht": true
+    },
+    "status": {
+      "spalte": [
+        "Status"
+      ]
+    },
+    "fortschritt": {
+      "spalte": [
+        "Fortschritt",
+        "Fertig %"
+      ]
+    },
+    "termin": {
+      "spalte": [
+        "Termin",
+        "Fertig bis",
+        "Ende"
+      ]
+    },
+    "kostenstelle": {
+      "spalte": [
+        "Kostenstelle"
+      ]
+    },
+    "hinweis": {
+      "spalte": [
+        "Hinweis",
+        "Bemerkung"
+      ]
+    }
+  }
+}

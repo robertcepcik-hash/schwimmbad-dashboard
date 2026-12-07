@@ -1,0 +1,16 @@
+{
+  "quelle": "workcycle",
+  "hinweis": "VORSCHLAG – Exportformat von WorkCycle mit der IT abstimmen. status_zuordnung übersetzt die Status-Texte aus WorkCycle in Status des Dashboards (in Freigabe, freigegeben, abgelehnt). Leerer Wert = nur merken, Status nicht ändern. Die Liste MUSS mit den echten Status-Texten gefüllt werden.",
+  "felder": {
+    "beleg":       { "spalte": ["Belegnummer", "SAP-Beleg", "Beleg"] },
+    "rechnungsnr": { "spalte": ["Rechnungsnummer", "Referenz"] },
+    "buchungskreis": { "spalte": ["Buchungskreis", "BuKrs"] },
+    "geschaeftsjahr": { "spalte": ["Geschäftsjahr", "GJahr"] },
+    "status":      { "spalte": ["Status", "Workflow-Status"], "pflicht": true },
+    "freigeber":   { "spalte": ["Freigegeben von", "Bearbeiter", "Freigeber"] },
+    "zeit":        { "spalte": ["Freigegeben am", "Datum", "Zeitpunkt"] }
+  },
+  "einstellungen": {
+    "status_zuordnung": { "Freigegeben": "freigegeben", "Abgelehnt": "abgelehnt", "In Prüfung": "in Freigabe", "Offen": "in Freigabe" }
+  }
+}

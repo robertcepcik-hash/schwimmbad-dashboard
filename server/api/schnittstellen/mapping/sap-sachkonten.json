@@ -1,0 +1,13 @@
+{
+  "quelle": "sap-sachkonten",
+  "hinweis": "VORSCHLAG – mit Buchhaltung abstimmen. Sachkontenliste (z. B. S_ALR_87012328). Steuerkennzeichen aus SAP werden über steuer_zuordnung auf V19 / V7 / V0 übersetzt – die Liste MUSS die Buchhaltung füllen.",
+  "felder": {
+    "konto":        { "spalte": ["Sachkonto", "Konto"], "pflicht": true },
+    "name":         { "spalte": ["Kurztext", "Bezeichnung", "Langtext"], "pflicht": true },
+    "kostenstelle": { "spalte": ["Kostenstelle"] },
+    "steuer":       { "spalte": ["Steuerkennzeichen", "StKz", "Steuer"] }
+  },
+  "einstellungen": {
+    "steuer_zuordnung": { "V19": "V19", "V7": "V7", "V0": "V0" }
+  }
+}

@@ -1,0 +1,27 @@
+{
+  "quelle": "erloese",
+  "hinweis": "VORSCHLAG – Einnahmen außerhalb der Kasse je Monat (z. B. Vermietung an Vereine und Schulen). Die Kasseneinnahmen kommen aus dem Kassenimport. Spaltennamen mit IT/Buchhaltung abstimmen.",
+  "felder": {
+    "periode": {
+      "spalte": [
+        "Periode",
+        "Monat"
+      ],
+      "pflicht": true
+    },
+    "sparte": {
+      "spalte": [
+        "Sparte",
+        "Bereich"
+      ],
+      "pflicht": true
+    },
+    "betrag": {
+      "spalte": [
+        "Betrag",
+        "Erlös"
+      ],
+      "pflicht": true
+    }
+  }
+}

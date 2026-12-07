@@ -1,0 +1,12 @@
+{
+  "hinweis": "VORSCHLAG – Dienste und Feldnamen mit der SAP-Basis abstimmen (hängt von SAP-Version und freigeschalteten Diensten ab). 'felder' ordnet Dashboard-Feld → SAP-Feld zu. Die Verarbeitung danach ist dieselbe wie beim Datei-Import.",
+  "sap-kreditoren": {
+    "pfad": "/sap/opu/odata/sap/API_BUSINESS_PARTNER/A_Supplier",
+    "felder": { "kreditor": "Supplier", "name": "SupplierName" }
+  },
+  "sap-offene-posten": {
+    "pfad": "/sap/opu/odata/sap/<DIENST_MIT_SAP_BASIS_ABSTIMMEN>",
+    "filter": "<FILTER_ABSTIMMEN, z. B. nur offene Kreditorenposten des Buchungskreises>",
+    "felder": { "buchungskreis": "CompanyCode", "geschaeftsjahr": "FiscalYear", "kreditor": "Supplier", "beleg": "AccountingDocument", "rechnungsnr": "DocumentReferenceID", "belegdatum": "DocumentDate", "faellig": "NetDueDate", "betrag": "AmountInCompanyCodeCurrency" }
+  }
+}

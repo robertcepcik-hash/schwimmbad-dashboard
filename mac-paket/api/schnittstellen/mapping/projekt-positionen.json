@@ -1,0 +1,44 @@
+{
+  "quelle": "projekt-positionen",
+  "hinweis": "VORSCHLAG – Aufträge, Nachträge, Abschläge, Angebote und Schlussrechnungen je Projekt. Abschläge und Schlussrechnungen als negative Beträge (bereits abgerechnet). Spaltennamen mit IT/Buchhaltung abstimmen.",
+  "felder": {
+    "kurz": {
+      "spalte": [
+        "Kurzname",
+        "Projekt"
+      ],
+      "pflicht": true
+    },
+    "datum": {
+      "spalte": [
+        "Datum"
+      ],
+      "pflicht": true
+    },
+    "art": {
+      "spalte": [
+        "Art"
+      ],
+      "pflicht": true
+    },
+    "text": {
+      "spalte": [
+        "Text",
+        "Bezeichnung"
+      ],
+      "pflicht": true
+    },
+    "betrag": {
+      "spalte": [
+        "Betrag",
+        "Betrag EUR"
+      ],
+      "pflicht": true
+    },
+    "abgerechnet": {
+      "spalte": [
+        "Abgerechnet"
+      ]
+    }
+  }
+}

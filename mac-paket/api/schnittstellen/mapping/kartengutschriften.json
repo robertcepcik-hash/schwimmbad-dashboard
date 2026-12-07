@@ -1,0 +1,28 @@
+{
+  "quelle": "kartengutschriften",
+  "hinweis": "VORSCHLAG – Gutschriften des Zahlungsdienstleisters für Kartenzahlungen, je Kassentag (aus Kontoauszug bzw. SAP). Spaltennamen mit IT/Buchhaltung abstimmen.",
+  "felder": {
+    "kassentag": {
+      "spalte": [
+        "Kassentag",
+        "Umsatztag",
+        "Datum"
+      ],
+      "pflicht": true
+    },
+    "betrag": {
+      "spalte": [
+        "Betrag",
+        "Gutschrift"
+      ],
+      "pflicht": true
+    },
+    "eingang": {
+      "spalte": [
+        "Eingang",
+        "Valuta",
+        "Buchungstag"
+      ]
+    }
+  }
+}

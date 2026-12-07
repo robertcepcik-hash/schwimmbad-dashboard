@@ -1,0 +1,23 @@
+{
+  "quelle": "sap-offene-posten",
+  "hinweis": "VORSCHLAG – mit Buchhaltung abstimmen. Offene Posten Kreditoren (z. B. FBL1N, Layout mit den unten genannten Spalten). Schlüssel = Buchungskreis + Geschäftsjahr + Belegnummer. In FBL1N stehen Rechnungen meist als Habenbetrag (mit Minus) – deshalb 'betrag_vorzeichen': 'absolut'. 'standard_status' = Status neuer Belege im Dashboard, bis WorkCycle ihn ändert.",
+  "felder": {
+    "buchungskreis":  { "spalte": ["Buchungskreis", "BuKr"] },
+    "geschaeftsjahr": { "spalte": ["Geschäftsjahr", "GJahr"] },
+    "kreditor":       { "spalte": ["Kreditor", "Konto"], "pflicht": true },
+    "name":           { "spalte": ["Name 1", "Name"] },
+    "beleg":          { "spalte": ["Belegnummer", "Belegnr"], "pflicht": true },
+    "rechnungsnr":    { "spalte": ["Referenz", "Rechnungsnummer"] },
+    "belegdatum":     { "spalte": ["Belegdatum"] },
+    "faellig":        { "spalte": ["Nettofälligkeit", "Nettofälligkeitsdatum", "Fällig"], "pflicht": true },
+    "betrag":         { "spalte": ["Betrag in Hauswährung", "Betrag in HW", "Betrag"], "pflicht": true },
+    "skonto_prozent": { "spalte": ["Skontoprozentsatz 1", "Skonto %"] },
+    "skonto_bis":     { "spalte": ["Skontofälligkeit", "Skonto bis"] },
+    "kostenstelle":   { "spalte": ["Kostenstelle"] }
+  },
+  "einstellungen": {
+    "betrag_vorzeichen": "absolut",
+    "standard_status": "in Freigabe",
+    "kostenstellen_zuordnung": {}
+  }
+}

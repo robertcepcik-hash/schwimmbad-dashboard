@@ -1,0 +1,9 @@
+node_modules/
+.env
+*.log
+.stand-*
+.eingerichtet
+import-ordner/*
+export-ordner/*
+!import-ordner/.gitkeep
+!export-ordner/.gitkeep

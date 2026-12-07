@@ -1,0 +1,29 @@
+{
+  "quelle": "zahlungsplan",
+  "hinweis": "VORSCHLAG – Geplante Ein- und Auszahlungen für die Liquiditätsvorschau (Löhne, Steuern, Sozialversicherung …). Auszahlungen negativ. Spaltennamen mit IT/Buchhaltung abstimmen.",
+  "felder": {
+    "tag": {
+      "spalte": [
+        "Datum",
+        "Fällig",
+        "Tag"
+      ],
+      "pflicht": true
+    },
+    "text": {
+      "spalte": [
+        "Text",
+        "Bezeichnung",
+        "Zahlung"
+      ],
+      "pflicht": true
+    },
+    "betrag": {
+      "spalte": [
+        "Betrag",
+        "Betrag EUR"
+      ],
+      "pflicht": true
+    }
+  }
+}

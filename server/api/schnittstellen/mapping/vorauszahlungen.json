@@ -1,0 +1,26 @@
+{
+  "quelle": "vorauszahlungen",
+  "hinweis": "VORSCHLAG – Bereits kassierte Leistungen, die noch offen sind (Saisonkarten, Gutscheine, Restguthaben), aus dem Kassensystem. Spaltennamen mit IT/Buchhaltung abstimmen.",
+  "felder": {
+    "art": {
+      "spalte": [
+        "Art",
+        "Bezeichnung"
+      ],
+      "pflicht": true
+    },
+    "betrag": {
+      "spalte": [
+        "Betrag",
+        "Offen"
+      ],
+      "pflicht": true
+    },
+    "stand": {
+      "spalte": [
+        "Stand",
+        "Datum"
+      ]
+    }
+  }
+}

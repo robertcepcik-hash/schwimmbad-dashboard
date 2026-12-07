@@ -1,0 +1,17 @@
+{
+  "hinweis": "VORSCHLAG – Format mit den Stadtwerken abstimmen (sie gleichen die Rechnungen aus). Felder: kreditor, lieferant, nr_intern, rechnungsnr, sap_beleg, buchungskreis, belegdatum, faellig, betrag_brutto, skonto_prozent, skonto_bis, skonto_betrag, zahlbetrag.",
+  "trenner": ";",
+  "dezimal": ",",
+  "kodierung": "utf-8",
+  "spalten": [
+    { "feld": "kreditor", "titel": "Kreditor" },
+    { "feld": "lieferant", "titel": "Lieferant" },
+    { "feld": "rechnungsnr", "titel": "Rechnungsnummer" },
+    { "feld": "sap_beleg", "titel": "SAP-Beleg" },
+    { "feld": "faellig", "titel": "Fällig am", "typ": "datum" },
+    { "feld": "betrag_brutto", "titel": "Rechnungsbetrag", "typ": "zahl" },
+    { "feld": "skonto_bis", "titel": "Skonto bis", "typ": "datum" },
+    { "feld": "skonto_betrag", "titel": "Skonto", "typ": "zahl" },
+    { "feld": "zahlbetrag", "titel": "Zahlbetrag", "typ": "zahl" }
+  ]
+}

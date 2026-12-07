@@ -1,0 +1,50 @@
+{
+  "quelle": "preise",
+  "hinweis": "VORSCHLAG – Lieferantenpreise (Netto je Einheit). Ein neuer Preis macht den bisherigen zum Vergleichspreis. Cent = ja, wenn der Preis in Cent angegeben ist (z. B. Gas je kWh). Spaltennamen mit IT/Buchhaltung abstimmen.",
+  "felder": {
+    "lieferant": {
+      "spalte": [
+        "Lieferant",
+        "Kreditor"
+      ],
+      "pflicht": true
+    },
+    "artikel": {
+      "spalte": [
+        "Artikel",
+        "Leistung"
+      ],
+      "pflicht": true
+    },
+    "einheit": {
+      "spalte": [
+        "Einheit",
+        "ME"
+      ]
+    },
+    "preis": {
+      "spalte": [
+        "Preis",
+        "Preis netto",
+        "Einzelpreis"
+      ],
+      "pflicht": true
+    },
+    "datum": {
+      "spalte": [
+        "Datum",
+        "Gültig ab"
+      ]
+    },
+    "cent": {
+      "spalte": [
+        "Cent"
+      ]
+    },
+    "kostenstelle": {
+      "spalte": [
+        "Kostenstelle"
+      ]
+    }
+  }
+}

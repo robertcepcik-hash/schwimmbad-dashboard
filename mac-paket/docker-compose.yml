@@ -1,0 +1,49 @@
+# Schwimmbad-Dashboard · TESTLAUF AUF DEM MAC (nur auf diesem Mac erreichbar, ohne HTTPS)
+# Gestartet wird mit „Start.command“ (Doppelklick). Nicht für den echten Betrieb verwenden.
+name: schwimmbad-test
+services:
+  db:
+    image: postgres:16
+    restart: unless-stopped
+    environment:
+      POSTGRES_DB: schwimmbad
+      POSTGRES_USER: schwimmbad
+      POSTGRES_PASSWORD: ${DB_PASSWORT:?DB_PASSWORT fehlt – bitte Start.command benutzen}
+    volumes:
+      - testdaten:/var/lib/postgresql/data
+      - ./db:/docker-entrypoint-initdb.d:ro      # Schema, Stammdaten und Updates 001–012 beim allerersten Start
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U schwimmbad -d schwimmbad"]
+      interval: 2s
+      timeout: 3s
+      retries: 60
+    networks: [intern]                          # kein Port nach außen
+
+  api:
+    build: ./api
+    restart: unless-stopped
+    user: "${HOST_UID:-1000}:${HOST_GID:-1000}"   # läuft als Ihr Mac-Benutzer: Import-/Export-Dateien gehören Ihnen
+    depends_on:
+      db: { condition: service_healthy }
+    environment:
+      PGHOST: db
+      PGDATABASE: schwimmbad
+      PGUSER: schwimmbad
+      PGPASSWORD: ${DB_PASSWORT}
+      COOKIE_SECURE: "false"           # nur für diesen lokalen Test ohne HTTPS
+      HINTER_PROXY: "false"
+      SITZUNG_MINUTEN: "30"
+      IMPORT_ORDNER: /daten/import-ordner
+      EXPORT_ORDNER: /daten/export-ordner
+      SAP_ODATA_AKTIV: "false"
+    volumes:
+      - ./import-ordner:/daten/import-ordner
+      - ./export-ordner:/daten/export-ordner
+    networks: [intern]
+    ports:
+      - "127.0.0.1:${MAC_PORT:-18080}:8080"   # nur dieser Mac: http://127.0.0.1:18080 (anderer Port: MAC_PORT in .env)
+
+volumes:
+  testdaten:
+networks:
+  intern:

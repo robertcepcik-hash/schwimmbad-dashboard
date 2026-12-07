@@ -1,0 +1,55 @@
+{
+  "quelle": "kasse",
+  "hinweis": "VORSCHLAG – Hersteller des Kassensystems und Exportformat sind noch offen. Ein Satz je Tag (und optional je Bereich). Fehlt 'Umsatz gesamt', wird bar + Karte gerechnet.",
+  "felder": {
+    "datum": {
+      "spalte": [
+        "Datum",
+        "Tag",
+        "Geschäftstag"
+      ],
+      "pflicht": true
+    },
+    "bereich": {
+      "spalte": [
+        "Bereich",
+        "Kasse",
+        "Warengruppe"
+      ]
+    },
+    "besucher": {
+      "spalte": [
+        "Besucher",
+        "Eintritte",
+        "Gäste"
+      ]
+    },
+    "umsatz_bar": {
+      "spalte": [
+        "Umsatz bar",
+        "Bar"
+      ]
+    },
+    "umsatz_karte": {
+      "spalte": [
+        "Umsatz Karte",
+        "Karte",
+        "EC/Kreditkarte"
+      ]
+    },
+    "umsatz": {
+      "spalte": [
+        "Umsatz gesamt",
+        "Umsatz",
+        "Gesamt"
+      ]
+    },
+    "differenz": {
+      "spalte": [
+        "Bargeld-Differenz",
+        "Kassendifferenz",
+        "Differenz"
+      ]
+    }
+  }
+}

@@ -1,0 +1,65 @@
+{
+  "quelle": "chemie",
+  "hinweis": "VORSCHLAG – Chemie- und Reinigungsmittel mit Bestand. Kategorie: Chemie oder Reinigung. Verbrauch je Woche in Einheiten; Vorjahr je 1.000 Gäste; Lieferzeit in Tagen. Spaltennamen mit IT/Buchhaltung abstimmen.",
+  "felder": {
+    "artikel": {
+      "spalte": [
+        "Artikel",
+        "Produkt"
+      ],
+      "pflicht": true
+    },
+    "kategorie": {
+      "spalte": [
+        "Kategorie",
+        "Art"
+      ],
+      "pflicht": true
+    },
+    "einheit": {
+      "spalte": [
+        "Einheit"
+      ]
+    },
+    "inhalt": {
+      "spalte": [
+        "Inhalt"
+      ]
+    },
+    "bestand": {
+      "spalte": [
+        "Bestand"
+      ],
+      "pflicht": true
+    },
+    "verbrauch_woche": {
+      "spalte": [
+        "Verbrauch je Woche",
+        "Verbrauch/Woche"
+      ]
+    },
+    "vj_je_1000": {
+      "spalte": [
+        "Vorjahr je 1000 Gäste",
+        "Vorjahr je 1.000 Gäste"
+      ]
+    },
+    "lieferzeit": {
+      "spalte": [
+        "Lieferzeit",
+        "Lieferzeit Tage"
+      ]
+    },
+    "preis": {
+      "spalte": [
+        "Preis",
+        "Preis netto"
+      ]
+    },
+    "hinweis": {
+      "spalte": [
+        "Hinweis"
+      ]
+    }
+  }
+}

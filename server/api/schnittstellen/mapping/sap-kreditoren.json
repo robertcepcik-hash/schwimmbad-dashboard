@@ -1,0 +1,8 @@
+{
+  "quelle": "sap-kreditoren",
+  "hinweis": "VORSCHLAG – mit IT/SAP abstimmen. Kreditorenliste (z. B. aus S_ALR_87012086 oder Tabelle LFA1). 'spalte' = möglicher Spaltenkopf im Export (mehrere erlaubt, Groß-/Kleinschreibung egal).",
+  "felder": {
+    "kreditor": { "spalte": ["Kreditor", "Lieferant", "Konto"], "pflicht": true },
+    "name":     { "spalte": ["Name 1", "Name", "Bezeichnung"], "pflicht": true }
+  }
+}

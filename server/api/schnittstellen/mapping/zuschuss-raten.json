@@ -1,0 +1,30 @@
+{
+  "quelle": "zuschuss-raten",
+  "hinweis": "VORSCHLAG – Raten des Zuschusses. Status: geplant, abgerufen, eingegangen. Spaltennamen mit IT/Buchhaltung abstimmen.",
+  "felder": {
+    "jahr": {
+      "spalte": [
+        "Jahr"
+      ],
+      "pflicht": true
+    },
+    "tag": {
+      "spalte": [
+        "Datum",
+        "Fällig"
+      ],
+      "pflicht": true
+    },
+    "betrag": {
+      "spalte": [
+        "Betrag"
+      ],
+      "pflicht": true
+    },
+    "status": {
+      "spalte": [
+        "Status"
+      ]
+    }
+  }
+}

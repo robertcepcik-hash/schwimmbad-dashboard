@@ -1,0 +1,43 @@
+{
+  "quelle": "forderungen",
+  "hinweis": "VORSCHLAG – Offene Forderungen des Bades (Vereine, Schulen, Kurse), z. B. aus der SAP-Debitorenliste. „Fällig seit“ = Fälligkeitsdatum. Spaltennamen mit IT/Buchhaltung abstimmen.",
+  "felder": {
+    "schuldner": {
+      "spalte": [
+        "Schuldner",
+        "Debitor",
+        "Name",
+        "Kunde"
+      ],
+      "pflicht": true
+    },
+    "beleg": {
+      "spalte": [
+        "Beleg",
+        "Rechnung",
+        "Rechnungsnummer"
+      ]
+    },
+    "betrag": {
+      "spalte": [
+        "Betrag",
+        "Offen"
+      ],
+      "pflicht": true
+    },
+    "seit": {
+      "spalte": [
+        "Fällig seit",
+        "Fällig",
+        "Fälligkeit"
+      ],
+      "pflicht": true
+    },
+    "erledigt": {
+      "spalte": [
+        "Erledigt",
+        "Bezahlt"
+      ]
+    }
+  }
+}

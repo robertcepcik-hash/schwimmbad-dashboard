@@ -1,0 +1,29 @@
+{
+  "quelle": "konten",
+  "hinweis": "VORSCHLAG – Kontostände je Bankkonto, z. B. aus dem SAP-Bankenbericht oder von Hand. Ein Satz je Konto; neuer Saldo ersetzt den alten. Spaltennamen mit IT/Buchhaltung abstimmen.",
+  "felder": {
+    "konto": {
+      "spalte": [
+        "Konto",
+        "Kontobezeichnung",
+        "Bank"
+      ],
+      "pflicht": true
+    },
+    "saldo": {
+      "spalte": [
+        "Saldo",
+        "Kontostand",
+        "Betrag"
+      ],
+      "pflicht": true
+    },
+    "stand": {
+      "spalte": [
+        "Stand",
+        "Datum",
+        "Stichtag"
+      ]
+    }
+  }
+}

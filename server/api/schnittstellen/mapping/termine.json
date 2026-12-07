@@ -1,0 +1,33 @@
+{
+  "quelle": "termine",
+  "hinweis": "VORSCHLAG – Termine und Fristen. Art: finanz (nur mit Haken „Finanz- und Personalfristen“), projekt, betrieb. Spaltennamen mit IT/Buchhaltung abstimmen.",
+  "felder": {
+    "datum": {
+      "spalte": [
+        "Datum",
+        "Frist",
+        "Termin am"
+      ],
+      "pflicht": true
+    },
+    "text": {
+      "spalte": [
+        "Termin",
+        "Text",
+        "Bezeichnung"
+      ],
+      "pflicht": true
+    },
+    "art": {
+      "spalte": [
+        "Art",
+        "Typ"
+      ]
+    },
+    "erledigt": {
+      "spalte": [
+        "Erledigt"
+      ]
+    }
+  }
+}

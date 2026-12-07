@@ -1,0 +1,13 @@
+Lieferant;Artikel;Einheit;Preis;Datum;Cent;Kostenstelle
+Chlor & Wasser GmbH;Chlorgranulat 25 kg;Sack;77,03;01.03.2022;;Chemikalien
+Chlor & Wasser GmbH;Chlorgranulat 25 kg;Sack;79,34;01.03.2023;;Chemikalien
+Chlor & Wasser GmbH;Chlorgranulat 25 kg;Sack;81,72;01.03.2024;;Chemikalien
+Chlor & Wasser GmbH;Chlorgranulat 25 kg;Sack;84,17;01.03.2025;;Chemikalien
+Wasserverband;Frischwasser;m³;2,13;01.03.2022;;Wasser/Abwasser
+Wasserverband;Frischwasser;m³;2,26;01.03.2023;;Wasser/Abwasser
+Wasserverband;Frischwasser;m³;2,40;01.03.2024;;Wasser/Abwasser
+Wasserverband;Frischwasser;m³;2,55;01.03.2025;;Wasser/Abwasser
+Energieversorger Süd;Gas Arbeitspreis;kWh;7,4991;01.03.2022;ja;Energie
+Energieversorger Süd;Gas Arbeitspreis;kWh;9,4691;01.03.2023;ja;Energie
+Energieversorger Süd;Gas Arbeitspreis;kWh;9,0410;01.03.2024;ja;Energie
+Energieversorger Süd;Gas Arbeitspreis;kWh;9,9271;01.03.2025;ja;Energie

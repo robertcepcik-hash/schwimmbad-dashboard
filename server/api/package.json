@@ -1,0 +1,10 @@
+{
+  "name": "schwimmbad-dashboard-server",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Anmeldung, Benutzer und Rechte für das Schwimmbad-Dashboard (PostgreSQL)",
+  "main": "server.js",
+  "engines": { "node": ">=22" },
+  "scripts": { "start": "node server.js", "erster-admin": "node erster-admin.js" },
+  "dependencies": { "pg": "8.13.1" }
+}

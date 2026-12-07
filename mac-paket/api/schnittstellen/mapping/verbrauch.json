@@ -1,0 +1,11 @@
+{
+  "quelle": "verbrauch",
+  "hinweis": "VORSCHLAG – Verbrauch je Monat aus Zählerständen oder den Abrechnungen der Versorger (Gas und Strom in kWh, Wasser in m³). Kosten sind freiwillig. Spaltennamen mit Technik/Buchhaltung abstimmen.",
+  "felder": {
+    "periode": { "spalte": ["Periode", "Monat"], "pflicht": true },
+    "medium":  { "spalte": ["Medium", "Art", "Energieträger"], "pflicht": true },
+    "menge":   { "spalte": ["Menge", "Verbrauch"], "pflicht": true },
+    "einheit": { "spalte": ["Einheit"] },
+    "kosten":  { "spalte": ["Kosten", "Betrag"] }
+  }
+}

@@ -1,0 +1,22 @@
+{
+  "hinweis": "VORSCHLAG – das Zielformat (z. B. Vorlage für die Belegerfassung per Datei in SAP) mit SAP/Buchhaltung abstimmen. Spalten können umbenannt, umsortiert oder entfernt werden. Felder: kreditor, lieferant, nr_intern, rechnungsnr, sap_beleg, buchungskreis, belegdatum, faellig, betrag_brutto, zeile, sachkonto, kostenstelle, kostenstelle_sap, auftrag, steuer, netto, steuerbetrag, buchungstext.",
+  "trenner": ";",
+  "dezimal": ",",
+  "kodierung": "utf-8",
+  "spalten": [
+    { "feld": "buchungskreis", "titel": "Buchungskreis" },
+    { "feld": "kreditor", "titel": "Kreditor" },
+    { "feld": "lieferant", "titel": "Lieferant" },
+    { "feld": "rechnungsnr", "titel": "Referenz" },
+    { "feld": "sap_beleg", "titel": "SAP-Beleg" },
+    { "feld": "belegdatum", "titel": "Belegdatum", "typ": "datum" },
+    { "feld": "zeile", "titel": "Zeile" },
+    { "feld": "sachkonto", "titel": "Sachkonto" },
+    { "feld": "kostenstelle_sap", "titel": "Kostenstelle" },
+    { "feld": "auftrag", "titel": "Auftrag" },
+    { "feld": "steuer", "titel": "Steuerkennzeichen" },
+    { "feld": "netto", "titel": "Betrag netto", "typ": "zahl" },
+    { "feld": "steuerbetrag", "titel": "Steuer", "typ": "zahl" },
+    { "feld": "buchungstext", "titel": "Buchungstext" }
+  ]
+}

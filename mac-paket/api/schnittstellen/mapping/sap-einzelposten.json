@@ -1,0 +1,15 @@
+{
+  "quelle": "sap-einzelposten",
+  "hinweis": "VORSCHLAG – mit Controlling abstimmen. Einzelposten je Kostenstelle mit Buchungsdatum (z. B. SAP KSB1), laufendes Jahr und Vorjahr. Damit vergleicht das Dashboard das Vorjahr tagesgenau. Die SAP-Kostenstellennummer wird wie bei sap-kostenstellen zugeordnet.",
+  "felder": {
+    "kostenstelle":  { "spalte": ["Kostenstelle", "KoSt"], "pflicht": true },
+    "beleg":         { "spalte": ["Belegnummer", "Beleg", "Belegnr"], "pflicht": true },
+    "position":      { "spalte": ["Position", "Pos", "Buchungszeile"] },
+    "buchungsdatum": { "spalte": ["Buchungsdatum", "Buch.dat.", "Datum"], "pflicht": true },
+    "betrag":        { "spalte": ["Wert/KWähr", "Betrag", "Wert in KWähr"], "pflicht": true },
+    "text":          { "spalte": ["Buchungstext", "Text", "Bezeichnung"] }
+  },
+  "einstellungen": {
+    "kostenstellen_zuordnung": {}
+  }
+}
