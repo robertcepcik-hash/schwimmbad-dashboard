@@ -22,9 +22,9 @@ Legende „Wer“: **C** = ich (Claude) · **N** = du · **IT** = IT der Stadtwe
 ## Die 20 Punkte
 
 ### Block A – Grundlage sichern und Weichen stellen (Tag 1–2)
-- [ ] 1. **Code sichern (C + N):** Du lädst `Schwimmbad-Test-Mac.zip` hier hoch. Ich lege ein privates GitHub-Repository an mit Dashboard, Server, Datenbank-Updates 001–012 und Tests. Ab dann ist jede Version gespeichert und nachvollziehbar.
-- [ ] 2. **Betriebsort entscheiden (N + GF + IT):** Server der Stadtwerke-IT (Linux-VM, nur intern/VPN) oder externer Hoster in Deutschland. Ich liefere dafür eine einseitige Entscheidungsvorlage mit Anforderungen (Docker, PostgreSQL 16, 2 CPU, 4 GB RAM, 50 GB, Backup).
-- [ ] 3. **Personalrat und Datenschutz klären (N):** Gibt es einen Personalrat/Betriebsrat? Das Protokoll zeigt, wer was getan hat, und ist damit meist zustimmungspflichtig. Den Termin früh setzen, weil die Zustimmung Zeit braucht. Den Datenschutzbeauftragten informieren.
+- [x] 1. **Code sichern (C + N):** *Erledigt 07.12.: privates Repository robertcepcik-hash/schwimmbad-dashboard.* Du lädst `Schwimmbad-Test-Mac.zip` hier hoch. Ich lege ein privates GitHub-Repository an mit Dashboard, Server, Datenbank-Updates 001–012 und Tests. Ab dann ist jede Version gespeichert und nachvollziehbar.
+- [ ] 2. **Betriebsort entscheiden (N + GF + IT):** *Vorlage erstellt 07.12. (`dokumente/Entscheidungsvorlage-Serverbetrieb.md`), Entscheidung offen.* Server der Stadtwerke-IT (Linux-VM, nur intern/VPN) oder externer Hoster in Deutschland. Ich liefere dafür eine einseitige Entscheidungsvorlage mit Anforderungen (Docker, PostgreSQL 16, 2 CPU, 4 GB RAM, 50 GB, Backup).
+- [ ] 3. *(zurückgestellt am 07.12., Entscheidung Nutzer: in der Vorbereitungsphase nicht relevant; vor dem echten Start erneut prüfen)* **Personalrat und Datenschutz klären (N):** Gibt es einen Personalrat/Betriebsrat? Das Protokoll zeigt, wer was getan hat, und ist damit meist zustimmungspflichtig. Den Termin früh setzen, weil die Zustimmung Zeit braucht. Den Datenschutzbeauftragten informieren.
 - [ ] 4. **Ansprechpartner und Termine festlegen (N):** IT (Server), Buchhaltung (SAP-Exporte), Kasse (Kassensystem), WorkCycle, GF (Freigabe). Einen kurzen Termin je Stelle in den ersten 3 Tagen ansetzen.
 
 ### Block B – Server und Sicherheit (Tag 2–5)
